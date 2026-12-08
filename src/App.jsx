@@ -1,13 +1,23 @@
-import React from 'react'
+import React from "react";
+import Layout from "./layout/Layout";
+import { Routes, Route } from "react-router-dom";
+import Home from "./pages/home/Home";
+import About from "./pages/about/About";
+import Collection from "./pages/collection";
+import Contact from "./pages/contact";
 function App() {
   return (
     <>
-      {/* <h1 className="p-8 text-center text-4xl font-bold text-blue-600">
-        Tailwind is working!
-      </h1> */}
-      <h1>Hello</h1>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/collection" element={<Collection />} />
+          <Route path="/contact" element={<Contact />} />
+        </Route>
+      </Routes>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
