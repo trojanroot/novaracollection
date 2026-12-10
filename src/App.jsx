@@ -3,8 +3,8 @@ import Layout from "./layout/Layout";
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/home/Home";
 import About from "./pages/about/About";
-import Collection from "./pages/collection";
-import Contact from "./pages/contact";
+import Collection from "./pages/collection/Collection";
+import Contact from "./pages/contact/Contact";
 function App() {
   return (
     <>
