@@ -31,9 +31,9 @@ function Header() {
             </Link>
           </nav>
           <div className="flex items-center justify-end gap-5 text-white">
-            <Heart className="h-6 w-6 cursor-pointer hover:hover:text-yellow-300" />
-            <ShoppingCart className="h-6 w-6 cursor-pointer hover:hover:text-yellow-300" />
-            <User className="h-6 w-6 cursor-pointer hover:hover:text-yellow-300" />
+            <Heart className="h-6 w-6 cursor-pointer hover:text-yellow-300" />
+            <ShoppingCart className="h-6 w-6 cursor-pointer hover:text-yellow-300" />
+            <User className="h-6 w-6 cursor-pointer hover:text-yellow-300" />
           </div>
         </div>
       </header>
