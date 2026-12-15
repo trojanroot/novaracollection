@@ -6,6 +6,7 @@ import About from "./pages/about/About";
 import Collection from "./pages/collection/Collection";
 import Contact from "./pages/contact/Contact";
 import Signin from "./pages/signin/Signin";
+import Signup from "./pages/signup/Signup";
 function App() {
   return (
     <>
@@ -16,6 +17,7 @@ function App() {
           <Route path="/collection" element={<Collection />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/signin" element={<Signin />} />
+          <Route path="/signup" element={<Signup />} />
         </Route>
       </Routes>
     </>

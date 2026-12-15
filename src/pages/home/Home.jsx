@@ -3,7 +3,9 @@ import React from "react";
 function Home() {
   return (
     <>
-      <h1></h1>
+      <div className="container">
+        <h1>Home</h1>
+      </div>
     </>
   );
 }

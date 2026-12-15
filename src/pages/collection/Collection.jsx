@@ -3,7 +3,9 @@ import React from 'react'
 function Collection() {
   return (
     <>
-        Collection
+        <div className="container">
+          <h1>collection</h1>
+        </div>
     </>
   )
 }
