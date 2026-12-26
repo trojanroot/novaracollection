@@ -8,6 +8,7 @@ import Contact from "./pages/contact/Contact";
 import Signin from "./pages/signin/Signin";
 import Signup from "./pages/signup/Signup";
 import Cart from "./pages/cart/Cart";
+import Underconstruction from "./pages/underConstruction/underConstruction";
 function App() {
   return (
     <>
@@ -20,6 +21,7 @@ function App() {
           <Route path="/signin" element={<Signin />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/cart" element={<Cart />} />
+          <Route path="/underconstruction" element={<Underconstruction />} />
         </Route>
       </Routes>
     </>
