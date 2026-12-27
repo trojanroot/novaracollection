@@ -9,7 +9,7 @@ function Footer() {
       <footer className="bg-[#201d1d] px-8 py-3">
         <div className="container">
           <div className="container grid grid-cols-5 items-center">
-            <div className="">
+            <div>
               <img
                 src={Logo}
                 alt="Logo of company"
@@ -57,7 +57,7 @@ function Footer() {
                   Our Collection
                 </Link>
                 <Link
-                  to="/trackorder"
+                  to="/underconstruction"
                   className="cursor-pointer hover:text-yellow-100"
                 >
                   Track Order
@@ -68,31 +68,31 @@ function Footer() {
               <h4 className="text-yellow-100">Customer Care</h4>
               <div className="grid ">
                 <Link
-                  to="/helpcenter"
+                  to="/underconstruction"
                   className="cursor-pointer hover:text-yellow-100"
                 >
                   Help Center
                 </Link>
                 <Link
-                  to="/shippinginformation"
+                  to="/underconstruction"
                   className="cursor-pointer hover:text-yellow-100"
                 >
                   Shipping Information
                 </Link>
                 <Link
-                  to="/returnexchange"
+                  to="/underconstruction"
                   className="cursor-pointer hover:text-yellow-100"
                 >
                   Return & exchange
                 </Link>
                 <Link
-                  to="/sizeguide"
+                  to="/underconstruction"
                   className="cursor-pointer hover:text-yellow-100"
                 >
                   Size Guide
                 </Link>
                 <Link
-                  to="/faqss"
+                  to="/underconstruction"
                   className="cursor-pointer hover:text-yellow-100"
                 >
                   FAQs
