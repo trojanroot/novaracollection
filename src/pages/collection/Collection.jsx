@@ -2,8 +2,10 @@ import React from "react";
 import DauraSuruwal from "../../assets/CollectionImage/daurasuruwal.png";
 import LinenKurti from "../../assets/CollectionImage/linenkurti.png";
 import { Star, ShoppingCart } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 function Collection() {
+  const navigation = useNavigate();
   return (
     <>
       <div className="bg-[#f5f2ef] font-serif">
@@ -46,7 +48,12 @@ function Collection() {
                 </div>
                 <div className="flex gap-6 p-4">
                   <p>Rs.10,000</p>
-                  <ShoppingCart className="w-10 h-10 p-[10px] bg-[#9d3939] border border-[#ded6cb] rounded-full flex items-center cursor-pointer justify-center"></ShoppingCart>
+                  <button>
+                    <ShoppingCart
+                      onClick={() => navigation("/cart")}
+                      className="w-10 h-10 p-[10px] bg-[#9d3939] border border-[#ded6cb] rounded-full flex items-center cursor-pointer justify-center"
+                    ></ShoppingCart>
+                  </button>
                 </div>
               </div>
             </div>
@@ -67,7 +74,12 @@ function Collection() {
                 </div>
                 <div className="flex gap-6 p-4">
                   <p>Rs.10,000</p>
-                  <ShoppingCart className="w-10 h-10 p-[10px] bg-[#9d3939] border border-[#ded6cb] cursor-pointer rounded-full flex items-center justify-center"></ShoppingCart>
+                  <button>
+                    <ShoppingCart
+                      onClick={() => navigation("/cart")}
+                      className="w-10 h-10 p-[10px] bg-[#9d3939] border border-[#ded6cb] cursor-pointer rounded-full flex items-center justify-center"
+                    ></ShoppingCart>
+                  </button>
                 </div>
               </div>
             </div>

@@ -2,8 +2,10 @@ import React from "react";
 import { Link } from "react-router-dom";
 import Logo from "../../assets/logo/logo.png";
 import { Heart, ShoppingCart, User } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 function Header() {
+  const navigation  = useNavigate();
   return (
     <>
       <header className=" bg-[#201d1d] px-8 py-3">
@@ -33,7 +35,10 @@ function Header() {
             </nav>
             <div className="flex items-center justify-end gap-5 text-white">
               <Heart className="h-6 w-6 cursor-pointer hover:text-yellow-300" />
-              <ShoppingCart className="h-6 w-6 cursor-pointer hover:text-yellow-300" />
+              <ShoppingCart
+                onClick={() => navigation("/cart")}
+                className="h-6 w-6 cursor-pointer hover:text-yellow-300"
+              />
               <User className="h-6 w-6 cursor-pointer hover:text-yellow-300" />
             </div>
           </div>
