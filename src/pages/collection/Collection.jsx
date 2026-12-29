@@ -2,10 +2,10 @@ import React from "react";
 import DauraSuruwal from "../../assets/CollectionImage/daurasuruwal.png";
 import LinenKurti from "../../assets/CollectionImage/linenkurti.png";
 import { Star, ShoppingCart } from "lucide-react";
-import { useNavigate } from "react-router-dom";
+import { useCart } from "../cart/CartContext";
 
-function Collection() {
-  const navigation = useNavigate();
+function Collection({ product }) {
+  const { addToCart } = useCart();
   return (
     <>
       <div className="bg-[#f5f2ef] font-serif">
@@ -50,7 +50,7 @@ function Collection() {
                   <p>Rs.10,000</p>
                   <button>
                     <ShoppingCart
-                      onClick={() => navigation("/cart")}
+                      onClick={() => addToCart("product")}
                       className="w-10 h-10 p-[10px] bg-[#9d3939] border border-[#ded6cb] rounded-full flex items-center cursor-pointer justify-center"
                     ></ShoppingCart>
                   </button>
@@ -76,7 +76,7 @@ function Collection() {
                   <p>Rs.10,000</p>
                   <button>
                     <ShoppingCart
-                      onClick={() => navigation("/cart")}
+                      onClick={() => addToCart("product")}
                       className="w-10 h-10 p-[10px] bg-[#9d3939] border border-[#ded6cb] cursor-pointer rounded-full flex items-center justify-center"
                     ></ShoppingCart>
                   </button>
