@@ -66,7 +66,7 @@ function Header() {
               )}
             </button>
 
-            <button onClick={() => navigation("/user")}>
+            <button onClick={() => navigation("/account")}>
               <User className="h-6 w-6 cursor-pointer hover:text-yellow-300 transition" />
             </button>
           </div>
